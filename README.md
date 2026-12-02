@@ -21,8 +21,6 @@
 **[Learn Claude Code](https://github.com/zlh-428/claude-code-learn)** -- 从 Agent Loop 到 MCP Plugin，20 个章节系统拆解 Claude Code 的 Harness 工程架构。不是使用教程，而是工程解剖：工具定义、权限沙箱、上下文压缩、子 Agent 派生、多 Agent 团队协作、Worktree 隔离 -- 理解 AI Coding 工具的内部运转机制，才能更好地驾驭它。
 
 ### Connect
-
-- WeChat: narutoku_n
 - Email: [narutoku0428@gmail.com](mailto:narutoku0428@gmail.com)
 
 ### 📝 AI Coding 实践
